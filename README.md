@@ -1,1 +1,3 @@
 # Supply Chain Software Implementation
+
+Manages supply chain software deployment projects from needs assessment through training. Implementation consultants create projects for clients, submit assessments documenting requirements and business processes, then select vendors based on evaluation criteria. Configuration management tracks multiple system modules with testing status. Training sessions log participant counts and completion. Each phase transition is gated - assessment approval moves to vendor selection, vendor selection advances to configuration, and finally to training phase. Pretty straightforward implementation tracking pattern for software deployment firms.
